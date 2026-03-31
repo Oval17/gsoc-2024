@@ -26,3 +26,6 @@ The API documentaiton of FreeCAD is generated with doxygen from the docstrings c
 
 #### Proposal Document
 Inside FreeCAD Folder
+
+### Final Verdict 
+Got Selected for SugarLabs Project
